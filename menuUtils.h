@@ -44,9 +44,9 @@ void printTeamInfo(void){
     std::cout << "Team members:" << std::endl;
 
     //TODO: change this part to reflect your team**********
-    std::cout << "\t [1] Kartikey Anand Dagar (s4037651@student.rmit.edu.au)" << std::endl;
-    std::cout << "\t [2] Lilandavaradan Arunkumar (s4062771@student.rmit.edu.au)" << std::endl;
-    std::cout << "\t [3] Abhi Bandi(@student.rmit.edu.au)" << std::endl;
+    std::cout << "\t [1] Kartikey Anand Dagar" << std::endl;
+    std::cout << "\t [2] Lilandavaradan Arunkumar" << std::endl;
+    std::cout << "\t [3] Abhi Bandi" << std::endl;
     //*************
 
     std::cout << std::endl;
